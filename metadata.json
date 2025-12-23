@@ -1,0 +1,7 @@
+{
+  "name": "LuminaryGram",
+  "description": "Полноценный клон Telegram Desktop на базе локального хранилища.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>LuminaryGram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Roboto', 'sans-serif'],
+          },
+          colors: {
+            tg: {
+              bg: '#0e1621',
+              sidebar: '#17212b',
+              active: '#2b5278',
+              hover: '#202b36',
+              primary: '#2481cc',
+              text: '#ffffff',
+              sub: '#708499',
+              bubbleMe: '#2b5278',
+              bubbleThem: '#182533',
+              online: '#48a3e0'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0e1621;
+      color: white;
+      -webkit-font-smoothing: antialiased;
+    }
+    .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+    .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+    .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 10px; }
+    
+    /* TG Bubble Styles */
+    .bubble {
+      position: relative;
+      max-width: 85%;
+      padding: 6px 12px 8px;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+    .bubble-me {
+      background: #2b5278;
+      border-radius: 12px 12px 0px 12px;
+    }
+    .bubble-them {
+      background: #182533;
+      border-radius: 12px 12px 12px 0px;
+    }
+    
+    /* Pattern background */
+    .chat-bg {
+      background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+      background-repeat: repeat;
+      background-attachment: fixed;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="h-full overflow-hidden">
+  <div id="root" class="h-full"></div>
+  <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
